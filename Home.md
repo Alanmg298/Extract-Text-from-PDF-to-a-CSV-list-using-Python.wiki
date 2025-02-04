@@ -1,4 +1,4 @@
-### Welcome to the Extract-Text-from-PDF-to-a-CSV-list-using-Python wiki!
+### Welcome to the Extract Text from PDF to a CSV list using Python wiki!
 
 1. Firts let's use the proper libraries 
 ![image](https://github.com/user-attachments/assets/b0f49c4b-66b2-4135-a901-c75d82763c94)
